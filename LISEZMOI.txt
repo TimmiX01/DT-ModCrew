@@ -1,4 +1,4 @@
-DT ModCrew 1.2.0  (par TimmiX)
+DT ModCrew 1.3.0  (par TimmiX)
 ==============================
 
 Gestionnaire de mods pour Dirt Town, avec Nexus Mods intégré.
@@ -7,6 +7,7 @@ Il ne modifie jamais dirttown.exe ni data.pack. Les mods passent par :
   - les mods du jeu, en version 0.2.0 et plus (%APPDATA%\Dirt Town\<compte>\mods)
 
 Lancement : double-cliquez sur "DT ModCrew.exe". Python n'est pas nécessaire.
+Langue : menu en bas à gauche (Français / English), le logiciel redémarre pour l'appliquer.
 
 ONGLETS
   Accueil        Version du jeu, branche Steam, état du Mod Loader et liste des problèmes à régler

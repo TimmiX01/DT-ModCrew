@@ -18,7 +18,7 @@
 - **Profile backups**, game file verification, logs with errors highlighted.
 - **Automatic updates** of DT ModCrew itself.
 - Windows 11 look, light and dark mode. Portable: everything stays in its own folder.
-- Interface in French.
+- English and French interface (language menu at the bottom left).
 
 ## Requirements
 
@@ -84,6 +84,7 @@ Créé par **TimmiX**
 - **Mod Loader** : installer, mettre à jour, activer ou désactiver le Dirt Town Mod Loader de veilednet.
 - **Sauvegardes du profil**, vérification des fichiers du jeu, journaux avec les erreurs en couleur.
 - **Mise à jour automatique** de DT ModCrew lui-même.
+- Interface en français et en anglais (menu de langue en bas à gauche).
 - Style Windows 11, mode clair et sombre. Portable : tout reste dans son dossier.
 
 ## Configuration requise
