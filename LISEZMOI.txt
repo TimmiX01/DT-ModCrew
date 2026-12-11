@@ -1,4 +1,4 @@
-DT ModCrew 1.4.0  (par TimmiX)
+DT ModCrew 1.5.0  (par TimmiX)
 ==============================
 
 Gestionnaire de mods pour Dirt Town, avec Nexus Mods intégré.
@@ -50,7 +50,7 @@ DOSSIER D'ARRIVÉE (installation automatique)
 INSTALLATION AUTOMATIQUE (selon le contenu de l'archive)
   Mod Loader (version.dll)             -> à côté de dirttown.exe, avec mods\mod_loader
   mod.toml du Mod Loader               -> <jeu>\mods\<dossier>
-  mod.toml "format = N" du jeu         -> %APPDATA%\Dirt Town\<compte>\mods\<id>
+  mod du jeu (bouton MODS)             -> %APPDATA%\Dirt Town\<compte>\mods\<id>
   carte seule (<nom>\<nom>.toml)       -> %APPDATA%\Dirt Town\<compte>\sites\<nom>
   autre chargeur (autre version.dll)   -> refusé : un seul version.dll peut tourner
   programme (.exe/.py)                 -> extrait dans data\outils
@@ -78,9 +78,8 @@ MISE À JOUR DU LOGICIEL
 
 À SAVOIR
   - Fermez le jeu avant d'installer, d'activer ou de supprimer un mod. Les mods sont lus au démarrage.
-  - Version 0.1.0 : tout marche avec le Mod Loader, machines comprises.
-    Version 0.2.0 (publique depuis le 10 déc.) : les machines viennent des mods du jeu (format 2) ;
-    celles des mods du Loader ([[catalog]]) n'arrivent ni au magasin ni dans le menu F10.
+  - Après une mise à jour du jeu, certains mods ne marchent plus tant qu'ils ne sont pas mis à jour.
+    « Mes mods » indique pour chacun s'il est compatible avec votre version du jeu.
   - Archives .7z et .rar : ouvertes avec le tar.exe intégré à Windows 10/11.
 
 AVERTISSEMENT

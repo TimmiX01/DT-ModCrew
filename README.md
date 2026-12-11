@@ -10,7 +10,7 @@
 
 - **Nexus Mods browser**: every Dirt Town mod on Nexus, with search, categories, sorting, pictures and file lists.
 - **Drop-in installs**: download a mod (the free "Slow download" works), drop the file in the *Mods à installer* folder or let DT ModCrew watch your Downloads folder, and it is installed in the right place automatically.
-- **Knows where everything goes**: the community Mod Loader, Mod Loader mods, the game's own mods (MODS button, format 1 and 2), and maps.
+- **Knows where everything goes**: the community Mod Loader, Mod Loader mods, the game's own mods (MODS button), and maps.
 - **My mods**: enable, disable or delete mods, see whether each one works with your version of the game.
 - **Crew (groups)**: create a group, invite friends with a code, and everyone plays with exactly the same mods. One button switches between *the crew's mods* and *my solo mods*. The leader picks editors who can change the list.
 - **Mod settings**: edit the mods' `mod_configs` options as a form.
@@ -42,7 +42,7 @@ Keep your crew between friends: mod authors do not always allow redistribution.
 
 ## Good to know
 
-- Dirt Town 0.2.0 has its own mod system (format 2). Machines from older Mod Loader mods (`[[catalog]]`) no longer reach the shop or the F10 menu until their authors update them. DT ModCrew shows this for each mod.
+- After a game update, some mods stop working until their authors update them. DT ModCrew shows for each mod whether it is compatible with your game version.
 - DT ModCrew never modifies `dirttown.exe` or `data.pack`.
 
 ## Disclaimer
@@ -77,7 +77,7 @@ Créé par **TimmiX**
 
 - **Nexus Mods intégré** : tous les mods Dirt Town de Nexus, avec recherche, catégories, tri, images et liste des fichiers.
 - **Installation automatique** : téléchargez un mod (le « Slow download » gratuit suffit), déposez le fichier dans le dossier *Mods à installer* ou laissez DT ModCrew surveiller vos Téléchargements : il est installé au bon endroit tout seul.
-- **Sait où va chaque chose** : le Mod Loader communautaire, les mods du Loader, les mods du jeu (bouton MODS, format 1 et 2) et les cartes.
+- **Sait où va chaque chose** : le Mod Loader communautaire, les mods du Loader, les mods du jeu (bouton MODS) et les cartes.
 - **Mes mods** : activer, désactiver, supprimer, et voir si chaque mod marche avec votre version du jeu.
 - **Groupe** : créez un groupe, invitez vos amis avec un code, et tout le monde joue avec exactement les mêmes mods. Un bouton passe des *mods du groupe* à *mes mods solo*. Le chef choisit les éditeurs qui peuvent changer la liste.
 - **Réglages des mods** : les options `mod_configs` des mods, sous forme de formulaire.
@@ -109,7 +109,7 @@ Gardez votre groupe entre amis : les auteurs des mods n'autorisent pas toujours 
 
 ## À savoir
 
-- Dirt Town 0.2.0 a son propre système de mods (format 2). Les machines des anciens mods du Mod Loader (`[[catalog]]`) n'arrivent plus au magasin ni dans le menu F10 tant que leurs auteurs ne les ont pas mis à jour. DT ModCrew l'indique pour chaque mod.
+- Après une mise à jour du jeu, certains mods ne marchent plus tant que leurs auteurs ne les ont pas mis à jour. DT ModCrew indique pour chaque mod s'il est compatible avec votre version du jeu.
 - DT ModCrew ne modifie jamais `dirttown.exe` ni `data.pack`.
 
 ## Avertissement
