@@ -1,0 +1,95 @@
+DT ModCrew 1.2.0  (par TimmiX)
+==============================
+
+Gestionnaire de mods pour Dirt Town, avec Nexus Mods intégré.
+Il ne modifie jamais dirttown.exe ni data.pack. Les mods passent par :
+  - le Mod Loader (version.dll à côté du jeu, mods dans <jeu>\mods)
+  - les mods du jeu, en version 0.2.0 et plus (%APPDATA%\Dirt Town\<compte>\mods)
+
+Lancement : double-cliquez sur "DT ModCrew.exe". Python n'est pas nécessaire.
+
+ONGLETS
+  Accueil        Version du jeu, branche Steam, état du Mod Loader et liste des problèmes à régler
+                 (chacun a son bouton). Boutons : Lancer le jeu, Sauvegarder mon profil (zip dans
+                 le dossier Sauvegardes), Vérifier les fichiers avec Steam.
+  Nexus Mods     Tous les mods Dirt Town de Nexus, avec recherche, catégorie, tri et images.
+                 "Télécharger et installer" ouvre la page du fichier : avec un compte gratuit, cliquez
+                 "Slow download". Le gestionnaire surveille ensuite votre dossier Téléchargements et
+                 installe le fichier tout seul au bon endroit.
+                 La colonne "Chez vous" indique les mods installés et les mises à jour disponibles.
+  Mes mods       Activer ou désactiver un mod (double-clic), le supprimer (il va à la Corbeille), ouvrir
+                 son dossier, voir sa compatibilité avec votre version du jeu.
+  Groupe         Jouer avec les mêmes mods que vos amis (voir GROUPE plus bas).
+  Réglages       Les fichiers mod_configs\*.ini des mods (touches, options), sous forme de formulaire.
+                 Le jeu prend les changements en compte en moins d'une seconde.
+  Mod Loader     Installer, mettre à jour, activer, désactiver ou désinstaller le Mod Loader de
+                 veilednet (Nexus #87), et voir les versions du jeu qu'il prend en charge.
+  Journaux       modloader.log et le journal du jeu, avec les erreurs en couleur.
+
+DOSSIER DU LOGICIEL (portable)
+  Tout est dans le dossier de l'exe, qui peut être déplacé ou copié (sur une clé USB, par exemple) :
+    DT ModCrew.exe
+    Mods à installer\       le dossier d'arrivée (voir ci-dessous)
+    Sauvegardes\            les sauvegardes de profil (bouton de l'Accueil)
+    data\    (caché)         réglages, mods installés, cache des images, journal du gestionnaire
+  Si le dossier de l'exe n'accepte pas l'écriture (Program Files, par exemple), le gestionnaire
+  utilise %APPDATA%\TimmiX DT Mod Manager à la place.
+
+DOSSIER D'ARRIVÉE (installation automatique)
+  "Mods à installer", à côté de l'exe (modifiable avec le bouton "Changer…").
+  Toute archive .zip, .7z ou .rar posée dans ce dossier est installée toute seule tant que le
+  gestionnaire est ouvert. Ensuite, elle est rangée dans un sous-dossier caché :
+    Installés\   installation réussie (vous pouvez la réinstaller en la remettant dans le dossier)
+    Échecs\      impossible à installer (un message explique pourquoi)
+  Pour voir ces sous-dossiers : Explorateur > Affichage > Afficher > Éléments masqués.
+  Si Dirt Town est ouvert, l'installation attend que vous fermiez le jeu.
+  Astuce : réglez votre navigateur pour qu'il demande où enregistrer chaque fichier, et choisissez
+  ce dossier pour les mods Dirt Town.
+
+INSTALLATION AUTOMATIQUE (selon le contenu de l'archive)
+  Mod Loader (version.dll)             -> à côté de dirttown.exe, avec mods\mod_loader
+  mod.toml du Mod Loader               -> <jeu>\mods\<dossier>
+  mod.toml "format = N" du jeu         -> %APPDATA%\Dirt Town\<compte>\mods\<id>
+  carte seule (<nom>\<nom>.toml)       -> %APPDATA%\Dirt Town\<compte>\sites\<nom>
+  autre chargeur (autre version.dll)   -> refusé : un seul version.dll peut tourner
+  programme (.exe/.py)                 -> extrait dans data\outils
+  Lors d'une mise à jour, l'ancienne version est gardée dans data\replaced.
+
+GROUPE (partage de mods entre amis)
+  - Créer : le chef colle une fois un petit script Google (Apps Script) dans son compte, en suivant
+    les 5 étapes de la fenêtre "Créer un groupe". Les mods du groupe vont dans le dossier
+    "DT ModCrew - groupe" de son Google Drive (jusqu'à 35 Mo par mod).
+  - Inviter : "Inviter des amis" donne un code (TDMG1-...). L'ami le colle dans "Rejoindre un groupe".
+    "Nouveau code d'invitation" rend l'ancien inutilisable.
+  - Rôles : le chef, et les éditeurs qu'il nomme, ajoutent, mettent à jour ou retirent des mods.
+    Les membres les reçoivent.
+  - "Les mods du groupe" : le gestionnaire télécharge ce qui manque, puis n'active que les mods du
+    groupe (et le Mod Loader s'il en faut un). Il vérifie les changements toutes les 5 minutes et
+    les installe quand le jeu est fermé.
+  - "Mes mods solo" : vos mods perso reviennent, tels que vous les aviez laissés. L'onglet
+    "Mes mods solo" de la page Groupe permet de préparer cette liste.
+  - Les fichiers des auteurs sont redistribués à votre groupe : gardez-le entre amis.
+
+MISE À JOUR DU LOGICIEL
+  Au démarrage (puis toutes les 6 heures), le manager regarde s'il existe une nouvelle version
+  publiée. Si oui, il la propose ; avec votre accord il la télécharge, la vérifie, remplace son
+  exe et redémarre. Bouton "Rechercher une mise à jour du logiciel" dans l'Accueil.
+
+À SAVOIR
+  - Fermez le jeu avant d'installer, d'activer ou de supprimer un mod. Les mods sont lus au démarrage.
+  - Version 0.1.0 : tout marche avec le Mod Loader, machines comprises.
+    Version 0.2.0 (publique depuis le 10 déc.) : les machines viennent des mods du jeu (format 2) ;
+    celles des mods du Loader ([[catalog]]) n'arrivent ni au magasin ni dans le menu F10.
+  - Archives .7z et .rar : ouvertes avec le tar.exe intégré à Windows 10/11.
+
+AVERTISSEMENT
+  DT ModCrew est un projet de fan, gratuit, non affilié ni approuvé par Skyturns, Dirt Town ou
+  Nexus Mods. Il est fourni « tel quel », sans aucune garantie : utilisez-le à vos risques et
+  sauvegardez votre profil avant les gros changements.
+  Les mods appartiennent à leurs auteurs. Le partage en groupe est destiné à un usage privé entre
+  amis ; chacun reste responsable de ce qu'il partage.
+
+© 2026 TimmiX. Tous droits réservés. Téléchargement et utilisation gratuits ; copie, modification
+ou republication avec l'accord de l'auteur. Logiciels libres inclus : voir MENTIONS-TIERS.txt.
+
+Sources : tdm_core.py (logique), tdm_group.py (groupe), tdm_update.py (mise à jour) et timmix_dt_mod_manager.py (interface), Python 3.11+ et Pillow.
