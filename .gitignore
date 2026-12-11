@@ -1,2 +1,7 @@
 # Le programme se publie dans les Releases, pas dans le depot
 *.exe
+
+# Dossiers crees si on lance le programme ici (reglages, cache)
+data/
+Mods à installer/
+__pycache__/

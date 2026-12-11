@@ -1,4 +1,4 @@
-DT ModCrew 1.3.0  (par TimmiX)
+DT ModCrew 1.4.0  (par TimmiX)
 ==============================
 
 Gestionnaire de mods pour Dirt Town, avec Nexus Mods intégré.
