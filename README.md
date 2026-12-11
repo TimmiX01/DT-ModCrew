@@ -2,7 +2,7 @@
 
 **Mod manager for Dirt Town: browse and install Nexus mods, and share the same mod set with your friends' crew.**
 
-*Français plus bas.* · Made by **TimmiX**
+*Français plus bas.*
 
 ---
 
@@ -70,8 +70,6 @@ You may download and use DT ModCrew for free. Copying, modifying or republishing
 # DT ModCrew (français)
 
 **Gestionnaire de mods pour Dirt Town : parcourez et installez les mods Nexus, et partagez les mêmes mods avec votre groupe d'amis.**
-
-Créé par **TimmiX**
 
 ## Fonctions
 
