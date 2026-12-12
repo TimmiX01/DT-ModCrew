@@ -1,8 +1,10 @@
 # DT ModCrew
 
+![DT ModCrew](images/header.jpg)
+
 **Mod manager for Dirt Town: browse and install Nexus mods, and share the same mod set with your friends' crew.**
 
-*Français plus bas.*
+[Download the latest version](../../releases/latest) · [Nexus Mods page](https://www.nexusmods.com/dirttown/mods/238) · *Français plus bas.*
 
 ---
 
@@ -19,6 +21,20 @@
 - **Automatic updates** of DT ModCrew itself.
 - Windows 11 look, light and dark mode. Portable: everything stays in its own folder.
 - English and French interface (language menu at the bottom left).
+
+## Screenshots
+
+**Crew: play with the same mods as your friends**
+
+![Crew page](images/crew.jpg)
+
+**Every Dirt Town mod on Nexus, installed in one click**
+
+![Nexus Mods page](images/nexus.jpg)
+
+**Mod settings as a form**
+
+![Mod settings page](images/settings.jpg)
 
 ## Requirements
 
@@ -70,6 +86,8 @@ You may download and use DT ModCrew for free. Copying, modifying or republishing
 # DT ModCrew (français)
 
 **Gestionnaire de mods pour Dirt Town : parcourez et installez les mods Nexus, et partagez les mêmes mods avec votre groupe d'amis.**
+
+[Télécharger la dernière version](../../releases/latest) · [Page Nexus Mods](https://www.nexusmods.com/dirttown/mods/238) · Les captures d'écran sont plus haut (interface en anglais ; le français se choisit en bas à gauche).
 
 ## Fonctions
 
