@@ -14,6 +14,7 @@
 - **Drop-in installs**: download a mod (the free "Slow download" works), drop the file in the *Mods à installer* folder or let DT ModCrew watch your Downloads folder, and it is installed in the right place automatically.
 - **Knows where everything goes**: the community Mod Loader, Mod Loader mods, the game's own mods (MODS button), and maps.
 - **My mods**: enable, disable or delete mods, see whether each one works with your version of the game.
+- **Update alerts**: DT ModCrew checks Nexus every 10 minutes and tells you when one of your mods has a newer version; one click opens the new file.
 - **Crew (groups)**: create a group, invite friends with a code, and everyone plays with exactly the same mods. One button switches between *the crew's mods* and *my solo mods*. The leader picks editors who can change the list.
 - **Mod settings**: edit the mods' `mod_configs` options as a form.
 - **Mod Loader**: install, update, enable or disable veilednet's Dirt Town Mod Loader.
@@ -95,6 +96,7 @@ You may download and use DT ModCrew for free. Copying, modifying or republishing
 - **Installation automatique** : téléchargez un mod (le « Slow download » gratuit suffit), déposez le fichier dans le dossier *Mods à installer* ou laissez DT ModCrew surveiller vos Téléchargements : il est installé au bon endroit tout seul.
 - **Sait où va chaque chose** : le Mod Loader communautaire, les mods du Loader, les mods du jeu (bouton MODS) et les cartes.
 - **Mes mods** : activer, désactiver, supprimer, et voir si chaque mod marche avec votre version du jeu.
+- **Mises à jour des mods** : DT ModCrew relit Nexus toutes les 10 minutes et signale quand un de vos mods a une version plus récente ; un clic ouvre le nouveau fichier.
 - **Groupe** : créez un groupe, invitez vos amis avec un code, et tout le monde joue avec exactement les mêmes mods. Un bouton passe des *mods du groupe* à *mes mods solo*. Le chef choisit les éditeurs qui peuvent changer la liste.
 - **Réglages des mods** : les options `mod_configs` des mods, sous forme de formulaire.
 - **Mod Loader** : installer, mettre à jour, activer ou désactiver le Dirt Town Mod Loader de veilednet.
