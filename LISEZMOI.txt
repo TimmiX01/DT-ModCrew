@@ -1,4 +1,4 @@
-DT ModCrew 1.7.3  (par TimmiX)
+DT ModCrew 1.7.5  (par TimmiX)
 ==============================
 
 Gestionnaire de mods pour Dirt Town, avec Nexus Mods intégré.
@@ -18,7 +18,7 @@ ONGLETS
                  "Slow download". Le gestionnaire surveille ensuite votre dossier Téléchargements et
                  installe le fichier tout seul au bon endroit.
                  La colonne "Chez vous" indique les mods installés et les mises à jour disponibles.
-  Mes mods       Activer ou désactiver un mod (double-clic), le supprimer (il va à la Corbeille), ouvrir
+  Mes mods       Activer ou désactiver un mod (double-clic), le supprimer (définitivement, avec son archive), ouvrir
                  son dossier, voir sa compatibilité avec votre version du jeu.
   Groupe         Jouer avec les mêmes mods que vos amis (voir GROUPE plus bas).
   Réglages       Les fichiers mod_configs\*.ini des mods (touches, options), sous forme de formulaire.
