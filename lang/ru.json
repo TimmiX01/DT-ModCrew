@@ -307,6 +307,7 @@
   "Solo mode: your personal mods are back.": "Режим соло: ваши личные моды вернулись.",
   "Some mods could not be changed:\n": "Некоторые моды не удалось изменить:\n",
   "Sort:": "Сортировка:",
+  "Startup error, Nexus list read again: %s": "Ошибка при запуске, список Nexus загружен заново: %s",
   "Status": "Состояние",
   "Status: %s": "Состояние: %s",
   "Steam > right-click Dirt Town > Properties > Betas.\n• None = the public version.\n• staging, staging2, staging3… = test versions, when the game offers them.\nThe Mod Loader tab shows which Loader version each game version needs.\nBack up your profile before switching: a save opened on a test version no longer opens on the public version.": "Steam > правый клик по Dirt Town > Свойства > Бета-версии.\n• Нет = публичная версия.\n• staging, staging2, staging3… = тестовые версии, когда игра их предлагает.\nНа вкладке Mod Loader указано, какая версия Loader нужна каждой версии игры.\nСделайте резервную копию профиля перед переключением: сохранение, открытое в тестовой версии, больше не откроется в публичной.",
